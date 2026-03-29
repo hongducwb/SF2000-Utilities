@@ -1,0 +1,11 @@
+FrogUI : https://github.com/tzubertowski/FrogUI/releases
+Modded : https://github.com/angree/sf2000-frogui-modded
+
+--Game thumbnails
+The patch_cores.py only searches for and patches core_87000000 inside each cores folder. Make sure you’re running the latest core so you can quit with Select+Start; otherwise, you’ll need to toggle Power OFF/ON to switch games.
+
+All you need to do is put the Python file in the root of your SD card. It will automatically find the core_87000000 cores and modify the Screenshot function.
+
+When you take a screenshot (L+R+Start), it will be saved in the same folder as your ROMs with the default .bmp extension, which is visible in FrogUI.
+
+No-brainer thumbnail maker—no internet, no PC—just play!
